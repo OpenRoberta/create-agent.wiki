@@ -5,3 +5,4 @@ In order to install this repository and obtain the latest build of arduino-creat
 4. type `go get github.com/OpenRoberta/create-agent/agent`
 5. sit back and relax, it will take some time to download all dependencies and build the workspace. Please note, that by default there is not output from go get command. It is not hanging, just takes some time to finish, please, be patient.
 6. your freshly built create-agent is at $GOPATH/bin/agent
+7. you can find the configuration file (config.ini) in the root of this repository.
